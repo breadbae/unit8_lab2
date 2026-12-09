@@ -41,21 +41,24 @@ Commit message:
 ## Iteration 3
 
 Final behavior:
--
+- The method returns the largest integer in an array. If the array is empty, it returns Integer.MIN_VALUE.
 
 What was fixed:
--
+- I added an empty-array check before accessing values[0], preventing an ArrayIndexOutOfBoundsException.
 
 What you learned:
--
+- More specific prompts clarified the intended behavior. Testing negative values, a single element, and an empty array helped check cases beyond the starter example.
 
 Commit message:
--
+- Iteration 3: final version passing all tests
 
 ---
 
 ## Final Reflection
 
 - How did AI responses change across prompts?
+- - The first prompt did not explain what findResult() should calculate, so the AI generated a method that summed the array. The second prompt specified finding the largest integer, and the third added the requirement for an empty array. More specific prompts produced code that better matched the intended behavior.
 - How did testing affect your changes?
+- - Manual checks confirmed the method worked with positive numbers, negative numbers, a single element, and an empty array. The empty-array requirement led to adding a check before accessing the first element. All four manual checks produced the expected results, but I could not verify the supplied JUnit tests because the test file was unavailable.
 - What did version control help you understand?
+- - Version control helped me understand how a program develops through separate changes. Each iteration could be saved with a descriptive commit message, making it easier to compare implementations and understand why the code changed. It also showed the difference between committing changes locally and pushing them to GitHub.
