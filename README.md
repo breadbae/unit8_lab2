@@ -9,16 +9,16 @@ Rachel Hall
 ## Iteration 1
 
 What the AI code does:
--
+- The AI-generated method adds all integers in the array and returns their sum.
 
 Tests passed/failed:
--
+- Running main() with {3, 7, 2, 9, 4} produced Result: 25. The supplied JUnit test file was unavailable, so JUnit results could not be recorded.
 
 What surprised you:
--
+- The first prompt specified the method’s name and parameters but did not explain what it should calculate. The generated implementation calculated a sum.
 
 Commit message:
--
+- Iteration 1: AI-generated implementation
 
 ---
 
