@@ -25,16 +25,16 @@ Commit message:
 ## Iteration 2
 
 What changed:
--
+- The method now returns the largest integer instead of the sum.
 
 What improved:
--
+- The starter array {3, 7, 2, 9, 4} returned 9, matching the expected maximum.
 
 What still failed and why:
--
+- The implementation accesses values[0], so an empty array would cause an ArrayIndexOutOfBoundsException. This was identified by code review. The supplied JUnit tests were unavailable.
 
 Commit message:
--
+- Iteration 2: largest value implementation
 
 ---
 
